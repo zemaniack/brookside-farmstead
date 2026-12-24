@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6eb">
+  <title>Brookside Farmstead | Our family home</title>
+  <meta name="description" content="A little look at life at Brookside Farmstead, from the horses by the red barn to apple picking with the family.">
+  <link rel="icon" href="barn.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="album.js" defer></script>
+</head>
+<body id="home">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="camera" viewBox="0 0 24 24"><path d="M5 6.75h1.8L8.6 4h6.8l1.8 2.75H20q2 0 2 2v9.5q0 2-2 2H4q-2 0-2-2v-9.5q0-2 2-2z"/><circle cx="12" cy="13" r="4"/></symbol>
+    <symbol id="heart" viewBox="0 0 39 35"><path d="M19 31C13 22 0 15 3 6 6-2 15 6 18 13 23 1 34-1 35 6 37 13 23 24 19 31Z"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a href="#home" class="brand"><img alt="" src="barn.svg" width="71" height="55">Brookside Farmstead</a>
+    <nav aria-label="Main">
+      <a href="#home" aria-current="location">Home</a>
+      <a href="#life">Life here</a>
+      <a href="#album"><svg aria-hidden="true"><use href="#camera"/></svg>Photo album</a>
+    </nav>
+  </header>
+  <main>
+    <section class="welcome" aria-labelledby="title">
+      <div class="wrap intro">
+        <div class="words">
+          <h1 id="title"><span class="hand">Welcome to<svg viewBox="0 0 38 40" aria-hidden="true"><path d="M6 20 13 4M14 26 31 14M18 34l14-1"/></svg></span>Brookside<br>Farmstead</h1>
+          <p>We share our little corner of the world with horses, dogs, cats and chickens. We’re glad you stopped by.</p>
+          <a href="#life" class="cta">Take a look around <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="print" role="group" aria-label="Featured photos">
+          <a class="feature" href="photos/horse.webp" aria-label="Enlarge featured photo">
+            <img src="photos/horse.webp" fetchpriority="high" alt="A brown and white horse grazing by the red barn">
+          </a>
+          <div class="strip">
+            <span class="hand" aria-live="polite"><span id="caption">A little afternoon snack</span> <svg aria-hidden="true"><use href="#heart"/></svg></span>
+            <div class="controls" hidden>
+              <button aria-label="Previous featured photo" data-step="-1"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              <button aria-label="Next featured photo" data-step="1"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pasture" aria-hidden="true"></div>
+    </section>
+
+    <section id="life" aria-labelledby="life-heading">
+      <div class="wrap story">
+        <a class="picking" href="photos/apples.webp" aria-label="Enlarge the apple picking photo">
+          <img loading="lazy" src="photos/apples.webp" alt="Three people picking apples with a red tractor and wooden crates">
+        </a>
+        <div>
+          <h2 id="life-heading">Life at Brookside</h2>
+          <p>Picking apples is a family affair around here. Even the dogs pitch in. Look <a class="inline-photo" href="photos/tree.webp">under the apple tree</a> and you’ll see one of them hard at work in the shade.</p>
+          <p>Brookside is our home. What we grow in the garden goes into our cooking, and every animal here, right down to the chickens, is part of the family.</p>
+          <a class="text-link" href="#album">See the photo album <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="album" class="wrap" aria-labelledby="album-heading">
+      <h2 id="album-heading">Our photo album</h2>
+      <div class="grid">
+        <a href="photos/horse.webp"><img loading="lazy" src="photos/horse-small.webp" alt="A brown and white horse grazing by the red barn"><span>A little afternoon snack</span></a>
+        <a href="photos/clover.webp"><img loading="lazy" src="photos/clover-small.webp" alt="A dark brindle dog lying in a patch of white clover"><span>Happy in the clover</span></a>
+        <a href="photos/tree.webp"><img loading="lazy" src="photos/tree-small.webp" alt="A tan dog standing in the shade of a tree full of apples"><span>Under the apple tree</span></a>
+        <a href="photos/apples.webp"><img loading="lazy" src="photos/apples-small.webp" alt="The family and tractor under the apple branches"><span>All hands on deck</span></a>
+        <a href="photos/bow.webp"><img loading="lazy" src="photos/bow-small.webp" alt="A tan dog in a big green bow resting on a striped rug"><span>All dressed up for a nap</span></a>
+        <a href="photos/picking.webp"><img loading="lazy" src="photos/picking-small.webp" alt="An apple held up among the branches while a family member looks up from the tractor"><span>Found a good one</span></a>
+        <a href="photos/mist.webp"><img loading="lazy" src="photos/mist-small.webp" alt="A bare tree in the mist framed by the barn and branches"><span>Fog out past the barn</span></a>
+        <a href="photos/picnic.webp"><img loading="lazy" src="photos/picnic-small.webp" alt="A bottle and glasses at a picnic table by a stone fireplace in the woods"><span>A toast in the woods</span></a>
+        <a href="photos/rainbow.webp"><img loading="lazy" src="photos/rainbow-small.webp" alt="A rainbow over sunlit trees across the field"><span>After the rain</span></a>
+        <a href="photos/arch.webp"><img loading="lazy" src="photos/arch-small.webp" alt="A man in a hard hat stands beneath a stone arch framed by autumn leaves"><span>One stone at a time</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span><img src="barn.svg" alt="" width="54" height="42">Brookside Farmstead</span>
+    <a href="#home">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+  <dialog aria-label="Photo album">
+    <div class="viewer">
+      <button class="close" aria-label="Close photo" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      <img alt="">
+      <div class="controls">
+        <button data-step="-1" aria-label="Previous photo"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <div aria-live="polite"><span class="hand"></span><small></small></div>
+        <button data-step="1" aria-label="Next photo"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
